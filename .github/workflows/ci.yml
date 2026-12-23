@@ -22,11 +22,6 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
           path: sdk
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          repository: nexmail-ai/nexmail-sdks
-          persist-credentials: false
-          path: sdks
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
@@ -34,6 +29,6 @@ jobs:
       - name: Build it and run it against a mock API
         run: |
           [ "$LANGUAGE" != python ] || pipx install uv==0.9.27
-          mkdir -p sdks/sdks && cp -R sdk "sdks/sdks/$LANGUAGE" && sdks/check.sh "$LANGUAGE"
+          cp -R sdk/.github/check check && mkdir check/sdks && cp -R sdk "check/sdks/$LANGUAGE" && check/check.sh "$LANGUAGE"
         env:
           LANGUAGE: go
