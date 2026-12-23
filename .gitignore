@@ -1,0 +1,15 @@
+.DS_Store
+.env*
+.npmrc
+.pypirc
+node_modules/
+dist/
+*.tgz
+package-lock.json
+__pycache__/
+.venv/
+*.gem
+vendor/
+composer.lock
+target/
+Cargo.lock

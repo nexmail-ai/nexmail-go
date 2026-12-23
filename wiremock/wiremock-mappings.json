@@ -1,0 +1,2940 @@
+{
+  "mappings": [
+    {
+      "id": "e8980506-c023-415e-8efe-e5f7386e24c9",
+      "name": "List brands - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": [\n    {\n      \"id\": \"id\",\n      \"name\": \"name\",\n      \"website\": \"website\",\n      \"extractionStatus\": \"not_started\"\n    }\n  ],\n  \"total\": 1.1,\n  \"hasMore\": true\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "e8980506-c023-415e-8efe-e5f7386e24c9",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "3dd54b59-f28c-4278-9024-6cf611c3394d",
+      "name": "Create a brand - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"name\": \"name\",\n    \"website\": \"website\",\n    \"description\": \"description\",\n    \"tagline\": \"tagline\",\n    \"industry\": \"industry\",\n    \"logoUrl\": \"logoUrl\",\n    \"locale\": \"locale\",\n    \"voiceSummary\": \"voiceSummary\",\n    \"contentDos\": \"contentDos\",\n    \"contentDonts\": \"contentDonts\",\n    \"currencyCode\": \"USD\",\n    \"defaultFromName\": \"defaultFromName\",\n    \"defaultFromEmail\": \"defaultFromEmail\",\n    \"defaultReplyTo\": \"defaultReplyTo\",\n    \"coreValues\": [\n      \"coreValues\"\n    ],\n    \"personalityTraits\": [\n      \"personalityTraits\"\n    ],\n    \"visualStyleKeywords\": [\n      \"visualStyleKeywords\"\n    ],\n    \"socialLinks\": {\n      \"key\": \"value\"\n    },\n    \"writingStyleGuidelines\": {\n      \"key\": \"value\"\n    },\n    \"colors\": [\n      {\n        \"hex\": \"#1A1A1A\",\n        \"role\": {\n          \"key\": \"value\"\n        },\n        \"name\": {\n          \"key\": \"value\"\n        }\n      }\n    ],\n    \"fonts\": [\n      {\n        \"family\": \"Inter\",\n        \"role\": {\n          \"key\": \"value\"\n        },\n        \"weight\": {\n          \"key\": \"value\"\n        }\n      }\n    ],\n    \"navLinks\": [\n      {\n        \"title\": \"Shop All\",\n        \"url\": \"https://acme.example.com/collections/all\",\n        \"type\": {\n          \"key\": \"value\"\n        }\n      }\n    ],\n    \"extractionStatus\": \"not_started\",\n    \"extractedAt\": \"2024-01-15T09:30:00Z\"\n  },\n  \"plan\": \"white_glove_trial\",\n  \"whiteGloveTrialEngagementId\": \"whiteGloveTrialEngagementId\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "3dd54b59-f28c-4278-9024-6cf611c3394d",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "66c69a36-aba9-4794-a539-70497b2f5bcb",
+      "name": "Get a brand with its profile, colors, fonts and links - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"name\": \"name\",\n    \"website\": \"website\",\n    \"description\": \"description\",\n    \"tagline\": \"tagline\",\n    \"industry\": \"industry\",\n    \"logoUrl\": \"logoUrl\",\n    \"locale\": \"locale\",\n    \"voiceSummary\": \"voiceSummary\",\n    \"contentDos\": \"contentDos\",\n    \"contentDonts\": \"contentDonts\",\n    \"currencyCode\": \"USD\",\n    \"defaultFromName\": \"defaultFromName\",\n    \"defaultFromEmail\": \"defaultFromEmail\",\n    \"defaultReplyTo\": \"defaultReplyTo\",\n    \"coreValues\": [\n      \"coreValues\"\n    ],\n    \"personalityTraits\": [\n      \"personalityTraits\"\n    ],\n    \"visualStyleKeywords\": [\n      \"visualStyleKeywords\"\n    ],\n    \"socialLinks\": {\n      \"key\": \"value\"\n    },\n    \"writingStyleGuidelines\": {\n      \"key\": \"value\"\n    },\n    \"colors\": [\n      {\n        \"hex\": \"#1A1A1A\",\n        \"role\": {\n          \"key\": \"value\"\n        },\n        \"name\": {\n          \"key\": \"value\"\n        }\n      }\n    ],\n    \"fonts\": [\n      {\n        \"family\": \"Inter\",\n        \"role\": {\n          \"key\": \"value\"\n        },\n        \"weight\": {\n          \"key\": \"value\"\n        }\n      }\n    ],\n    \"navLinks\": [\n      {\n        \"title\": \"Shop All\",\n        \"url\": \"https://acme.example.com/collections/all\",\n        \"type\": {\n          \"key\": \"value\"\n        }\n      }\n    ],\n    \"extractionStatus\": \"not_started\",\n    \"extractedAt\": \"2024-01-15T09:30:00Z\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "66c69a36-aba9-4794-a539-70497b2f5bcb",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "395a9e6c-62c1-4579-893b-c157c42f3c34",
+      "name": "Update a brand profile - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}",
+        "method": "PATCH",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"name\": \"name\",\n    \"website\": \"website\",\n    \"description\": \"description\",\n    \"tagline\": \"tagline\",\n    \"industry\": \"industry\",\n    \"logoUrl\": \"logoUrl\",\n    \"locale\": \"locale\",\n    \"voiceSummary\": \"voiceSummary\",\n    \"contentDos\": \"contentDos\",\n    \"contentDonts\": \"contentDonts\",\n    \"currencyCode\": \"USD\",\n    \"defaultFromName\": \"defaultFromName\",\n    \"defaultFromEmail\": \"defaultFromEmail\",\n    \"defaultReplyTo\": \"defaultReplyTo\",\n    \"coreValues\": [\n      \"coreValues\"\n    ],\n    \"personalityTraits\": [\n      \"personalityTraits\"\n    ],\n    \"visualStyleKeywords\": [\n      \"visualStyleKeywords\"\n    ],\n    \"socialLinks\": {\n      \"key\": \"value\"\n    },\n    \"writingStyleGuidelines\": {\n      \"key\": \"value\"\n    },\n    \"colors\": [\n      {\n        \"hex\": \"#1A1A1A\",\n        \"role\": {\n          \"key\": \"value\"\n        },\n        \"name\": {\n          \"key\": \"value\"\n        }\n      }\n    ],\n    \"fonts\": [\n      {\n        \"family\": \"Inter\",\n        \"role\": {\n          \"key\": \"value\"\n        },\n        \"weight\": {\n          \"key\": \"value\"\n        }\n      }\n    ],\n    \"navLinks\": [\n      {\n        \"title\": \"Shop All\",\n        \"url\": \"https://acme.example.com/collections/all\",\n        \"type\": {\n          \"key\": \"value\"\n        }\n      }\n    ],\n    \"extractionStatus\": \"not_started\",\n    \"extractedAt\": \"2024-01-15T09:30:00Z\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "395a9e6c-62c1-4579-893b-c157c42f3c34",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "d26e8045-a30f-4ff8-b76c-0a4df31a56a2",
+      "name": "Website extraction status - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/extraction",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"status\": \"not_started\",\n  \"extractedAt\": \"2024-01-15T09:30:00Z\",\n  \"sourceUrl\": \"sourceUrl\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "d26e8045-a30f-4ff8-b76c-0a4df31a56a2",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "95c0d7f8-ce33-4bff-b612-4fba4c0948c1",
+      "name": "Run website extraction - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/extraction",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"status\": \"not_started\",\n  \"extractedAt\": \"2024-01-15T09:30:00Z\",\n  \"sourceUrl\": \"sourceUrl\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "95c0d7f8-ce33-4bff-b612-4fba4c0948c1",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "9d0c2179-bd26-45db-905f-c7e0f134d86b",
+      "name": "List Brand Knowledge entries - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/knowledge",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": [\n    {\n      \"id\": \"id\",\n      \"type\": \"fact\",\n      \"statement\": \"statement\",\n      \"status\": \"proposed\",\n      \"source\": \"source\",\n      \"tags\": [\n        \"tags\"\n      ],\n      \"channels\": [\n        \"channels\"\n      ],\n      \"createdAt\": \"createdAt\",\n      \"updatedAt\": \"updatedAt\"\n    }\n  ],\n  \"total\": 1.1,\n  \"hasMore\": true\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "9d0c2179-bd26-45db-905f-c7e0f134d86b",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "3cfbde17-64b1-4429-92e8-072ec4fd9545",
+      "name": "Add a Brand Knowledge entry - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/knowledge",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"type\": \"fact\",\n    \"statement\": \"statement\",\n    \"status\": \"proposed\",\n    \"source\": \"source\",\n    \"tags\": [\n      \"tags\"\n    ],\n    \"channels\": [\n      \"channels\"\n    ],\n    \"createdAt\": \"createdAt\",\n    \"updatedAt\": \"updatedAt\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "3cfbde17-64b1-4429-92e8-072ec4fd9545",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "626eecd0-af3f-413e-847b-ed963dff565b",
+      "name": "Get a Brand Knowledge entry - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/knowledge/{entryId}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "entryId": {
+            "equalTo": "entryId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"type\": \"fact\",\n    \"statement\": \"statement\",\n    \"status\": \"proposed\",\n    \"source\": \"source\",\n    \"tags\": [\n      \"tags\"\n    ],\n    \"channels\": [\n      \"channels\"\n    ],\n    \"createdAt\": \"createdAt\",\n    \"updatedAt\": \"updatedAt\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "626eecd0-af3f-413e-847b-ed963dff565b",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "04358bfc-31af-4d29-8642-b8964a212511",
+      "name": "Delete a Brand Knowledge entry - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/knowledge/{entryId}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "entryId": {
+            "equalTo": "entryId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"deleted\": true,\n  \"id\": \"id\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "04358bfc-31af-4d29-8642-b8964a212511",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "6710fcd5-3891-4c92-b332-b2ab543d3368",
+      "name": "Update a Brand Knowledge entry - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/knowledge/{entryId}",
+        "method": "PATCH",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "entryId": {
+            "equalTo": "entryId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"type\": \"fact\",\n    \"statement\": \"statement\",\n    \"status\": \"proposed\",\n    \"source\": \"source\",\n    \"tags\": [\n      \"tags\"\n    ],\n    \"channels\": [\n      \"channels\"\n    ],\n    \"createdAt\": \"createdAt\",\n    \"updatedAt\": \"updatedAt\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "6710fcd5-3891-4c92-b332-b2ab543d3368",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "e87e0db7-3900-40f2-87d4-52479aa5cc85",
+      "name": "List or search products - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/products",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": [\n    {\n      \"id\": \"id\",\n      \"externalId\": \"externalId\",\n      \"title\": \"title\",\n      \"handle\": \"handle\",\n      \"url\": \"url\",\n      \"vendor\": \"vendor\",\n      \"productType\": \"productType\",\n      \"tags\": [\n        \"tags\"\n      ],\n      \"images\": [\n        {\n          \"src\": \"https://cdn.example.com/tee.jpg\",\n          \"alt\": \"Front view\"\n        }\n      ],\n      \"isActive\": true,\n      \"variants\": [\n        {\n          \"id\": \"id\",\n          \"externalId\": \"externalId\",\n          \"title\": \"title\"\n        }\n      ]\n    }\n  ],\n  \"total\": 1.1,\n  \"hasMore\": true\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "e87e0db7-3900-40f2-87d4-52479aa5cc85",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "27434681-4c26-4bbf-9b2c-fbe939539c2e",
+      "name": "Create or update a product - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/products",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"externalId\": \"externalId\",\n    \"title\": \"title\",\n    \"handle\": \"handle\",\n    \"url\": \"url\",\n    \"vendor\": \"vendor\",\n    \"productType\": \"productType\",\n    \"tags\": [\n      \"tags\"\n    ],\n    \"images\": [\n      {\n        \"src\": \"https://cdn.example.com/tee.jpg\",\n        \"alt\": \"Front view\"\n      }\n    ],\n    \"isActive\": true,\n    \"variants\": [\n      {\n        \"id\": \"id\",\n        \"externalId\": \"externalId\",\n        \"title\": \"title\"\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "27434681-4c26-4bbf-9b2c-fbe939539c2e",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "1bdf67cf-4c24-48f9-b709-2fbff0ab6eaf",
+      "name": "Get a product with its variants - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/products/{productId}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "productId": {
+            "equalTo": "productId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"externalId\": \"externalId\",\n    \"title\": \"title\",\n    \"handle\": \"handle\",\n    \"url\": \"url\",\n    \"vendor\": \"vendor\",\n    \"productType\": \"productType\",\n    \"tags\": [\n      \"tags\"\n    ],\n    \"images\": [\n      {\n        \"src\": \"https://cdn.example.com/tee.jpg\",\n        \"alt\": \"Front view\"\n      }\n    ],\n    \"isActive\": true,\n    \"variants\": [\n      {\n        \"id\": \"id\",\n        \"externalId\": \"externalId\",\n        \"title\": \"title\"\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "1bdf67cf-4c24-48f9-b709-2fbff0ab6eaf",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "f6b312dc-e422-49d3-bbd8-e70ca0d83752",
+      "name": "Archive a product - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/products/{productId}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "productId": {
+            "equalTo": "productId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"deleted\": true,\n  \"id\": \"id\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "f6b312dc-e422-49d3-bbd8-e70ca0d83752",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "d5daa6db-8568-4a7f-b6f5-8ea57503ec95",
+      "name": "Bulk create or update products - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/products/bulk",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"upserted\": 1.1,\n  \"failed\": 1.1,\n  \"results\": [\n    {\n      \"externalId\": \"externalId\",\n      \"status\": \"upserted\",\n      \"id\": \"id\",\n      \"error\": \"error\"\n    }\n  ]\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "d5daa6db-8568-4a7f-b6f5-8ea57503ec95",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "d943ef7c-06e3-4b74-871d-128c5aa64245",
+      "name": "List templates - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/templates",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": [\n    {\n      \"id\": \"id\",\n      \"name\": \"name\",\n      \"subject\": \"subject\",\n      \"previewText\": \"previewText\",\n      \"createdAt\": \"2024-01-15T09:30:00Z\",\n      \"updatedAt\": \"2024-01-15T09:30:00Z\",\n      \"screenshotUrl\": \"screenshotUrl\"\n    }\n  ],\n  \"total\": 1.1,\n  \"hasMore\": true\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "d943ef7c-06e3-4b74-871d-128c5aa64245",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "b59c04ea-d8ce-426c-836e-5c952b9af14a",
+      "name": "Commission an email - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/templates",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 202,
+        "body": "{\n  \"data\": {\n    \"templateId\": \"templateId\",\n    \"generationId\": \"generationId\",\n    \"ticketId\": \"ticketId\",\n    \"status\": \"queued\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "b59c04ea-d8ce-426c-836e-5c952b9af14a",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "b8c3dbd6-03b5-4fe0-9e22-d51db464c63e",
+      "name": "Get a template - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/templates/{templateId}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "templateId": {
+            "equalTo": "templateId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"name\": \"name\",\n    \"subject\": \"subject\",\n    \"previewText\": \"previewText\",\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"updatedAt\": \"2024-01-15T09:30:00Z\",\n    \"screenshotUrl\": \"screenshotUrl\",\n    \"html\": \"html\",\n    \"status\": \"generating\",\n    \"error\": \"error\",\n    \"errorCode\": \"clarification_required\",\n    \"warnings\": [\n      {\n        \"code\": \"product_unresolved\",\n        \"detail\": \"detail\"\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "b8c3dbd6-03b5-4fe0-9e22-d51db464c63e",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "dda183de-5f25-4bfd-b657-82c1879dd8ff",
+      "name": "Archive a template - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/templates/{templateId}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "templateId": {
+            "equalTo": "templateId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"deleted\": true,\n  \"id\": \"id\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "dda183de-5f25-4bfd-b657-82c1879dd8ff",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "ae2fd43a-6258-48d9-88f5-41a1dbf5e130",
+      "name": "Run preflight checks - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/templates/{templateId}/preflight",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "templateId": {
+            "equalTo": "templateId"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"data\": {\n    \"passed\": true,\n    \"status\": \"pass\",\n    \"summary\": {\n      \"blockers\": 1.1,\n      \"warnings\": 1.1,\n      \"infos\": 1.1\n    },\n    \"findings\": [\n      {\n        \"code\": \"code\",\n        \"severity\": \"blocker\",\n        \"message\": \"message\"\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "ae2fd43a-6258-48d9-88f5-41a1dbf5e130",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "e1c4d43c-b9f1-4f8f-b1e2-54bb96892746",
+      "name": "Ask for changes to a design - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/templates/{templateId}/edit",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "templateId": {
+            "equalTo": "templateId"
+          }
+        }
+      },
+      "response": {
+        "status": 202,
+        "body": "{\n  \"data\": {\n    \"templateId\": \"templateId\",\n    \"generationId\": \"generationId\",\n    \"ticketId\": \"ticketId\",\n    \"status\": \"queued\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "e1c4d43c-b9f1-4f8f-b1e2-54bb96892746",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "6b8cb1dc-0db8-4596-b7b5-4982f4a2499b",
+      "name": "List tickets - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/tickets",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": [\n    {\n      \"id\": \"id\",\n      \"externalId\": \"externalId\",\n      \"type\": \"email\",\n      \"status\": \"queued\",\n      \"blocked\": true,\n      \"blockedReason\": \"blockedReason\",\n      \"title\": \"title\",\n      \"brief\": \"brief\",\n      \"sectionCategory\": \"footer\",\n      \"templateId\": \"templateId\",\n      \"openRoundNumber\": 1.1,\n      \"dueAt\": \"2024-01-15T09:30:00Z\",\n      \"sendAt\": \"2024-01-15T09:30:00Z\",\n      \"createdAt\": \"2024-01-15T09:30:00Z\",\n      \"updatedAt\": \"2024-01-15T09:30:00Z\",\n      \"abTest\": {\n        \"axis\": \"subject_line\",\n        \"hypothesis\": \"hypothesis\",\n        \"variantB\": {}\n      },\n      \"variants\": [\n        {\n          \"templateId\": \"templateId\",\n          \"position\": 1.1,\n          \"letter\": \"letter\"\n        }\n      ]\n    }\n  ],\n  \"total\": 1.1,\n  \"hasMore\": true\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "6b8cb1dc-0db8-4596-b7b5-4982f4a2499b",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "00a71a6c-bf9b-4df6-b85d-ad2a4f5e3b78",
+      "name": "Commission a design - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/tickets",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 202,
+        "body": "{\n  \"data\": {\n    \"ticketId\": \"ticketId\",\n    \"type\": \"email\",\n    \"status\": \"queued\",\n    \"templateId\": \"templateId\",\n    \"dueAt\": \"2024-01-15T09:30:00Z\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "00a71a6c-bf9b-4df6-b85d-ad2a4f5e3b78",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "09b169de-1153-4cf4-8a4b-a7efb31dace7",
+      "name": "Get a ticket - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/tickets/{ticketId}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "ticketId": {
+            "equalTo": "ticketId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"externalId\": \"externalId\",\n    \"type\": \"email\",\n    \"status\": \"queued\",\n    \"blocked\": true,\n    \"blockedReason\": \"blockedReason\",\n    \"title\": \"title\",\n    \"brief\": \"brief\",\n    \"sectionCategory\": \"footer\",\n    \"templateId\": \"templateId\",\n    \"openRoundNumber\": 1.1,\n    \"dueAt\": \"2024-01-15T09:30:00Z\",\n    \"sendAt\": \"2024-01-15T09:30:00Z\",\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"updatedAt\": \"2024-01-15T09:30:00Z\",\n    \"abTest\": {\n      \"axis\": \"subject_line\",\n      \"hypothesis\": \"hypothesis\",\n      \"variantB\": {},\n      \"result\": {\n        \"status\": \"pending\",\n        \"arms\": [\n          {\n            \"position\": 1.1,\n            \"letter\": \"letter\"\n          }\n        ]\n      }\n    },\n    \"variants\": [\n      {\n        \"templateId\": \"templateId\",\n        \"position\": 1.1,\n        \"letter\": \"letter\"\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "09b169de-1153-4cf4-8a4b-a7efb31dace7",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "80e17425-c001-4439-bf9a-4dad74a4fb16",
+      "name": "Move a ticket's planned send - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/tickets/{ticketId}",
+        "method": "PATCH",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "ticketId": {
+            "equalTo": "ticketId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"externalId\": \"externalId\",\n    \"type\": \"email\",\n    \"status\": \"queued\",\n    \"blocked\": true,\n    \"blockedReason\": \"blockedReason\",\n    \"title\": \"title\",\n    \"brief\": \"brief\",\n    \"sectionCategory\": \"footer\",\n    \"templateId\": \"templateId\",\n    \"openRoundNumber\": 1.1,\n    \"dueAt\": \"2024-01-15T09:30:00Z\",\n    \"sendAt\": \"2024-01-15T09:30:00Z\",\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"updatedAt\": \"2024-01-15T09:30:00Z\",\n    \"abTest\": {\n      \"axis\": \"subject_line\",\n      \"hypothesis\": \"hypothesis\",\n      \"variantB\": {},\n      \"result\": {\n        \"status\": \"pending\",\n        \"arms\": [\n          {\n            \"position\": 1.1,\n            \"letter\": \"letter\"\n          }\n        ]\n      }\n    },\n    \"variants\": [\n      {\n        \"templateId\": \"templateId\",\n        \"position\": 1.1,\n        \"letter\": \"letter\"\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "80e17425-c001-4439-bf9a-4dad74a4fb16",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "4d469066-a6f2-43c5-8716-d851b36c5c2f",
+      "name": "Ask for changes to a design you have been shown - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/tickets/{ticketId}/revisions",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "ticketId": {
+            "equalTo": "ticketId"
+          }
+        }
+      },
+      "response": {
+        "status": 202,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"externalId\": \"externalId\",\n    \"type\": \"email\",\n    \"status\": \"queued\",\n    \"blocked\": true,\n    \"blockedReason\": \"blockedReason\",\n    \"title\": \"title\",\n    \"brief\": \"brief\",\n    \"sectionCategory\": \"footer\",\n    \"templateId\": \"templateId\",\n    \"openRoundNumber\": 1.1,\n    \"dueAt\": \"2024-01-15T09:30:00Z\",\n    \"sendAt\": \"2024-01-15T09:30:00Z\",\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"updatedAt\": \"2024-01-15T09:30:00Z\",\n    \"abTest\": {\n      \"axis\": \"subject_line\",\n      \"hypothesis\": \"hypothesis\",\n      \"variantB\": {},\n      \"result\": {\n        \"status\": \"pending\",\n        \"arms\": [\n          {\n            \"position\": 1.1,\n            \"letter\": \"letter\"\n          }\n        ]\n      }\n    },\n    \"variants\": [\n      {\n        \"templateId\": \"templateId\",\n        \"position\": 1.1,\n        \"letter\": \"letter\"\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "4d469066-a6f2-43c5-8716-d851b36c5c2f",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "a862d3bb-e6dc-40f8-aaf9-6089a9061341",
+      "name": "Send a note to whoever is building this now - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/tickets/{ticketId}/direction",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "ticketId": {
+            "equalTo": "ticketId"
+          }
+        }
+      },
+      "response": {
+        "status": 202,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"externalId\": \"externalId\",\n    \"type\": \"email\",\n    \"status\": \"queued\",\n    \"blocked\": true,\n    \"blockedReason\": \"blockedReason\",\n    \"title\": \"title\",\n    \"brief\": \"brief\",\n    \"sectionCategory\": \"footer\",\n    \"templateId\": \"templateId\",\n    \"openRoundNumber\": 1.1,\n    \"dueAt\": \"2024-01-15T09:30:00Z\",\n    \"sendAt\": \"2024-01-15T09:30:00Z\",\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"updatedAt\": \"2024-01-15T09:30:00Z\",\n    \"abTest\": {\n      \"axis\": \"subject_line\",\n      \"hypothesis\": \"hypothesis\",\n      \"variantB\": {},\n      \"result\": {\n        \"status\": \"pending\",\n        \"arms\": [\n          {\n            \"position\": 1.1,\n            \"letter\": \"letter\"\n          }\n        ]\n      }\n    },\n    \"variants\": [\n      {\n        \"templateId\": \"templateId\",\n        \"position\": 1.1,\n        \"letter\": \"letter\"\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "a862d3bb-e6dc-40f8-aaf9-6089a9061341",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "90fac721-0fa8-4e93-915c-0ec2781be642",
+      "name": "Approve a design - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/tickets/{ticketId}/approve",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "ticketId": {
+            "equalTo": "ticketId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"externalId\": \"externalId\",\n    \"type\": \"email\",\n    \"status\": \"queued\",\n    \"blocked\": true,\n    \"blockedReason\": \"blockedReason\",\n    \"title\": \"title\",\n    \"brief\": \"brief\",\n    \"sectionCategory\": \"footer\",\n    \"templateId\": \"templateId\",\n    \"openRoundNumber\": 1.1,\n    \"dueAt\": \"2024-01-15T09:30:00Z\",\n    \"sendAt\": \"2024-01-15T09:30:00Z\",\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"updatedAt\": \"2024-01-15T09:30:00Z\",\n    \"abTest\": {\n      \"axis\": \"subject_line\",\n      \"hypothesis\": \"hypothesis\",\n      \"variantB\": {},\n      \"result\": {\n        \"status\": \"pending\",\n        \"arms\": [\n          {\n            \"position\": 1.1,\n            \"letter\": \"letter\"\n          }\n        ]\n      }\n    },\n    \"variants\": [\n      {\n        \"templateId\": \"templateId\",\n        \"position\": 1.1,\n        \"letter\": \"letter\"\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "90fac721-0fa8-4e93-915c-0ec2781be642",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "94d74984-a7fb-4bfb-b895-15a4ee0196af",
+      "name": "Call off a ticket - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/tickets/{ticketId}/cancel",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "ticketId": {
+            "equalTo": "ticketId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"externalId\": \"externalId\",\n    \"type\": \"email\",\n    \"status\": \"queued\",\n    \"blocked\": true,\n    \"blockedReason\": \"blockedReason\",\n    \"title\": \"title\",\n    \"brief\": \"brief\",\n    \"sectionCategory\": \"footer\",\n    \"templateId\": \"templateId\",\n    \"openRoundNumber\": 1.1,\n    \"dueAt\": \"2024-01-15T09:30:00Z\",\n    \"sendAt\": \"2024-01-15T09:30:00Z\",\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"updatedAt\": \"2024-01-15T09:30:00Z\",\n    \"abTest\": {\n      \"axis\": \"subject_line\",\n      \"hypothesis\": \"hypothesis\",\n      \"variantB\": {},\n      \"result\": {\n        \"status\": \"pending\",\n        \"arms\": [\n          {\n            \"position\": 1.1,\n            \"letter\": \"letter\"\n          }\n        ]\n      }\n    },\n    \"variants\": [\n      {\n        \"templateId\": \"templateId\",\n        \"position\": 1.1,\n        \"letter\": \"letter\"\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "94d74984-a7fb-4bfb-b895-15a4ee0196af",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "f3b096fc-0650-457d-b3dd-7867d80e5a68",
+      "name": "List media assets - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/media",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": [\n    {\n      \"id\": \"id\",\n      \"url\": \"url\",\n      \"title\": \"title\",\n      \"altText\": \"altText\",\n      \"category\": \"category\",\n      \"source\": \"source\",\n      \"width\": 1.1,\n      \"height\": 1.1,\n      \"mimeType\": \"mimeType\"\n    }\n  ],\n  \"total\": 1.1,\n  \"hasMore\": true\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "f3b096fc-0650-457d-b3dd-7867d80e5a68",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "3ca22a91-4a33-4f41-ab80-4a8c023c1bca",
+      "name": "Import a media asset from a URL - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/media",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"url\": \"url\",\n    \"title\": \"title\",\n    \"altText\": \"altText\",\n    \"category\": \"category\",\n    \"source\": \"source\",\n    \"width\": 1.1,\n    \"height\": 1.1,\n    \"mimeType\": \"mimeType\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "3ca22a91-4a33-4f41-ab80-4a8c023c1bca",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "c50469f4-af20-40f8-a417-2f69555e16a8",
+      "name": "Connected ESP providers and their capabilities - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/esp/integrations",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"connected\": true,\n    \"providers\": [\n      {\n        \"provider\": \"provider\",\n        \"displayName\": \"displayName\"\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "c50469f4-af20-40f8-a417-2f69555e16a8",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "1b8acc4e-fa1c-4766-9c0b-7cf6a12ba014",
+      "name": "Lists and segments available to send to - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/esp/audiences",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"lists\": [\n      {\n        \"id\": \"id\",\n        \"name\": \"name\",\n        \"type\": \"type\"\n      }\n    ],\n    \"segments\": [\n      {\n        \"id\": \"id\",\n        \"name\": \"name\",\n        \"type\": \"type\"\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "1b8acc4e-fa1c-4766-9c0b-7cf6a12ba014",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "37fe9eed-e94f-4680-be57-c90c6a0c2f86",
+      "name": "Prior exports for a set of templates - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/esp/exports",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        },
+        "queryParameters": {
+          "templateId": {
+            "hasExactly": [
+              {
+                "equalTo": "templateId"
+              }
+            ]
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": [\n    {\n      \"templateId\": \"templateId\",\n      \"espProvider\": \"espProvider\",\n      \"espTemplateId\": \"espTemplateId\",\n      \"editorType\": \"editorType\",\n      \"editUrl\": \"editUrl\",\n      \"updatedAt\": \"updatedAt\"\n    }\n  ],\n  \"total\": 1.1\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "37fe9eed-e94f-4680-be57-c90c6a0c2f86",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "5efc1735-4365-403b-919f-76b69d4a9d33",
+      "name": "Export a template to a connected ESP - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/esp/export-template",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"data\": {\n    \"success\": true,\n    \"espTemplateId\": \"espTemplateId\",\n    \"espProvider\": \"espProvider\",\n    \"exportedAt\": \"2024-01-15T09:30:00Z\",\n    \"editUrl\": \"editUrl\",\n    \"wasUpdate\": true,\n    \"editorType\": \"editorType\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "5efc1735-4365-403b-919f-76b69d4a9d33",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "ae36b993-66d3-431c-b661-4335573a62dd",
+      "name": "Create a campaign in a connected ESP - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/esp/campaigns",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"data\": {\n    \"success\": true,\n    \"espCampaignId\": \"espCampaignId\",\n    \"espProvider\": \"espProvider\",\n    \"status\": \"status\",\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"editUrl\": \"editUrl\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "ae36b993-66d3-431c-b661-4335573a62dd",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "eb6a3e09-f46b-439c-a825-e21d3924c5e4",
+      "name": "Sender options for a campaign - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/esp/senders",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"senders\": [\n      {\n        \"id\": null,\n        \"fromName\": \"fromName\",\n        \"fromEmail\": \"fromEmail\",\n        \"replyTo\": null,\n        \"isDefault\": true,\n        \"lastUsedAt\": null\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "eb6a3e09-f46b-439c-a825-e21d3924c5e4",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "16804806-59c5-48e8-9c63-13cbcfb5d6ff",
+      "name": "Omnichannel drafts an email can be added to - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/esp/omnichannel-drafts",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"drafts\": [\n      {\n        \"espCampaignId\": \"espCampaignId\",\n        \"name\": \"name\",\n        \"createdAt\": \"createdAt\",\n        \"editUrl\": null,\n        \"paths\": [\n          {\n            \"espMessageId\": \"espMessageId\",\n            \"name\": \"name\",\n            \"nexmailTemplateId\": null,\n            \"includeAudienceIds\": [\n              \"includeAudienceIds\"\n            ],\n            \"excludeAudienceIds\": [\n              \"excludeAudienceIds\"\n            ]\n          }\n        ]\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "16804806-59c5-48e8-9c63-13cbcfb5d6ff",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "3de63da1-a5a0-4348-a623-a1d3844523bb",
+      "name": "Add an email to an omnichannel draft - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/esp/omnichannel-drafts/{espCampaignId}/paths",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "espCampaignId": {
+            "equalTo": "espCampaignId"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"data\": {\n    \"success\": true,\n    \"espCampaignId\": \"espCampaignId\",\n    \"espMessageId\": \"espMessageId\",\n    \"editUrl\": \"editUrl\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "3de63da1-a5a0-4348-a623-a1d3844523bb",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "45131b00-f321-4234-8249-0b3a158efef4",
+      "name": "List webhook endpoints - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/webhooks",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": [\n    {\n      \"id\": \"id\",\n      \"url\": \"url\",\n      \"description\": \"description\",\n      \"enabledEvents\": [\n        \"brand.extraction.completed\"\n      ],\n      \"clientId\": \"clientId\",\n      \"status\": \"active\",\n      \"consecutiveFailures\": 1.1,\n      \"lastSuccessAt\": \"lastSuccessAt\",\n      \"lastFailureAt\": \"lastFailureAt\",\n      \"createdAt\": \"createdAt\"\n    }\n  ],\n  \"total\": 1.1\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "45131b00-f321-4234-8249-0b3a158efef4",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      },
+      "postServeActions": []
+    },
+    {
+      "id": "d430e23f-29b1-4688-a464-d81ccb97d291",
+      "name": "Create a webhook endpoint - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/webhooks",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"url\": \"url\",\n    \"description\": \"description\",\n    \"enabledEvents\": [\n      \"brand.extraction.completed\"\n    ],\n    \"clientId\": \"clientId\",\n    \"status\": \"active\",\n    \"consecutiveFailures\": 1.1,\n    \"lastSuccessAt\": \"lastSuccessAt\",\n    \"lastFailureAt\": \"lastFailureAt\",\n    \"createdAt\": \"createdAt\",\n    \"secret\": \"secret\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "d430e23f-29b1-4688-a464-d81ccb97d291",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "4a0af194-d068-4839-97b7-cbeddc5af6b4",
+      "name": "Get a webhook endpoint - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/webhooks/{webhookId}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "webhookId": {
+            "equalTo": "webhookId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"url\": \"url\",\n    \"description\": \"description\",\n    \"enabledEvents\": [\n      \"brand.extraction.completed\"\n    ],\n    \"clientId\": \"clientId\",\n    \"status\": \"active\",\n    \"consecutiveFailures\": 1.1,\n    \"lastSuccessAt\": \"lastSuccessAt\",\n    \"lastFailureAt\": \"lastFailureAt\",\n    \"createdAt\": \"createdAt\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "4a0af194-d068-4839-97b7-cbeddc5af6b4",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "35eafefe-401e-49c3-ac4e-92e31c19d9b4",
+      "name": "Delete a webhook endpoint - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/webhooks/{webhookId}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "webhookId": {
+            "equalTo": "webhookId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"deleted\": true,\n  \"id\": \"id\"\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "35eafefe-401e-49c3-ac4e-92e31c19d9b4",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "7ee97bb8-9d91-482c-be08-abb1c8c2fa2f",
+      "name": "Update a webhook endpoint - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/webhooks/{webhookId}",
+        "method": "PATCH",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "webhookId": {
+            "equalTo": "webhookId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"url\": \"url\",\n    \"description\": \"description\",\n    \"enabledEvents\": [\n      \"brand.extraction.completed\"\n    ],\n    \"clientId\": \"clientId\",\n    \"status\": \"active\",\n    \"consecutiveFailures\": 1.1,\n    \"lastSuccessAt\": \"lastSuccessAt\",\n    \"lastFailureAt\": \"lastFailureAt\",\n    \"createdAt\": \"createdAt\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "7ee97bb8-9d91-482c-be08-abb1c8c2fa2f",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "247182ef-5274-42f2-a155-2f30e3e7641f",
+      "name": "Rotate the signing secret - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/webhooks/{webhookId}/secret",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "webhookId": {
+            "equalTo": "webhookId"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"url\": \"url\",\n    \"description\": \"description\",\n    \"enabledEvents\": [\n      \"brand.extraction.completed\"\n    ],\n    \"clientId\": \"clientId\",\n    \"status\": \"active\",\n    \"consecutiveFailures\": 1.1,\n    \"lastSuccessAt\": \"lastSuccessAt\",\n    \"lastFailureAt\": \"lastFailureAt\",\n    \"createdAt\": \"createdAt\",\n    \"secret\": \"secret\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "247182ef-5274-42f2-a155-2f30e3e7641f",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "584ddf9c-919a-44c6-b5b0-4efe4074d5af",
+      "name": "List delivery attempts - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/webhooks/{webhookId}/deliveries",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "webhookId": {
+            "equalTo": "webhookId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": [\n    {\n      \"id\": \"id\",\n      \"eventId\": \"eventId\",\n      \"eventType\": \"eventType\",\n      \"status\": \"pending\",\n      \"attempts\": 1.1,\n      \"responseStatus\": 1.1,\n      \"errorMessage\": \"errorMessage\",\n      \"nextAttemptAt\": \"nextAttemptAt\",\n      \"deliveredAt\": \"deliveredAt\",\n      \"createdAt\": \"createdAt\"\n    }\n  ],\n  \"total\": 1.1,\n  \"hasMore\": true\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "584ddf9c-919a-44c6-b5b0-4efe4074d5af",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "7586992e-f0bb-4bd0-a810-3bf32632d431",
+      "name": "Send a test delivery - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/webhooks/{webhookId}/deliveries",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "webhookId": {
+            "equalTo": "webhookId"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"queued\": 1.1\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "7586992e-f0bb-4bd0-a810-3bf32632d431",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "73b7b331-2a20-441f-a015-1a353ff2ac99",
+      "name": "Create or update up to 100 users - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/users/batch",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"users\": [\n      {\n        \"userId\": \"userId\",\n        \"profileId\": null,\n        \"ignoredKeys\": [\n          \"ignoredKeys\"\n        ],\n        \"error\": null\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "73b7b331-2a20-441f-a015-1a353ff2ac99",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "8aaebe6e-50ef-4a0f-a091-4e485e37d5c3",
+      "name": "Read a user - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/users/{userId}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "userId": {
+            "equalTo": "userId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"userId\": \"userId\",\n    \"profileId\": \"profileId\",\n    \"email\": \"email\",\n    \"devices\": [\n      {\n        \"platform\": \"ios\",\n        \"deviceModel\": null,\n        \"osVersion\": null,\n        \"appVersion\": null,\n        \"permission\": \"not_determined\",\n        \"reachable\": true,\n        \"lastSeenAt\": \"2024-01-15T09:30:00Z\"\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "8aaebe6e-50ef-4a0f-a091-4e485e37d5c3",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "ace230d7-a271-4878-a04f-0e4dd5ffc9f2",
+      "name": "Create or update a user - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/users/{userId}",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "userId": {
+            "equalTo": "userId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"userId\": \"userId\",\n    \"profileId\": \"profileId\",\n    \"ignoredKeys\": [\n      \"ignoredKeys\"\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "ace230d7-a271-4878-a04f-0e4dd5ffc9f2",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "2fb08df7-e697-4374-b39d-fa6da34244ec",
+      "name": "Delete a user - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/users/{userId}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "userId": {
+            "equalTo": "userId"
+          }
+        }
+      },
+      "response": {
+        "status": 202,
+        "body": "{\n  \"data\": {\n    \"requestId\": \"requestId\",\n    \"status\": \"processing\",\n    \"profilesDeleted\": 1.1,\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"eventsDeletedAt\": \"2024-01-15T09:30:00Z\",\n    \"completedAt\": \"2024-01-15T09:30:00Z\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "2fb08df7-e697-4374-b39d-fa6da34244ec",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "2829f344-81f6-40b5-b9fc-b07caebed155",
+      "name": "Find profiles by email - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/profiles",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        },
+        "queryParameters": {
+          "email": {
+            "equalTo": "email"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"profiles\": [\n      {\n        \"profileId\": \"profileId\",\n        \"email\": null,\n        \"externalId\": null,\n        \"firstName\": null,\n        \"lastName\": null,\n        \"phone\": null,\n        \"source\": \"source\",\n        \"properties\": {\n          \"key\": \"value\"\n        },\n        \"consent\": null,\n        \"suppression\": null,\n        \"lists\": [\n          {\n            \"listId\": \"listId\",\n            \"name\": \"name\",\n            \"status\": \"subscribed\",\n            \"subscribedAt\": null,\n            \"unsubscribedAt\": null,\n            \"optInRequestedAt\": null\n          }\n        ],\n        \"createdAt\": null,\n        \"updatedAt\": null\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "2829f344-81f6-40b5-b9fc-b07caebed155",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "85fd0e09-4c9b-4a06-8707-f7ba0c58d46f",
+      "name": "Create or update a profile - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/profiles",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"profileId\": \"profileId\",\n    \"created\": true,\n    \"ignoredKeys\": [\n      \"ignoredKeys\"\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "85fd0e09-4c9b-4a06-8707-f7ba0c58d46f",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "16e9577c-3ed6-4a24-9553-45ec251d2650",
+      "name": "Read a profile - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/profiles/{profileId}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "profileId": {
+            "equalTo": "profileId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"profileId\": \"profileId\",\n    \"email\": \"email\",\n    \"externalId\": \"externalId\",\n    \"firstName\": \"firstName\",\n    \"lastName\": \"lastName\",\n    \"phone\": \"phone\",\n    \"source\": \"source\",\n    \"properties\": {\n      \"key\": \"value\"\n    },\n    \"consent\": {\n      \"state\": \"state\",\n      \"optInLevel\": \"optInLevel\",\n      \"updatedAt\": \"2024-01-15T09:30:00Z\"\n    },\n    \"suppression\": {\n      \"reason\": \"hard_bounce\",\n      \"scope\": \"global\"\n    },\n    \"lists\": [\n      {\n        \"listId\": \"listId\",\n        \"name\": \"name\",\n        \"status\": \"subscribed\",\n        \"subscribedAt\": null,\n        \"unsubscribedAt\": null,\n        \"optInRequestedAt\": null\n      }\n    ],\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"updatedAt\": \"2024-01-15T09:30:00Z\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "16e9577c-3ed6-4a24-9553-45ec251d2650",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "a66a578e-e02b-4d4f-b2db-12f1e0a18ad7",
+      "name": "Delete a person for a privacy request - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/profiles/{profileId}",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "profileId": {
+            "equalTo": "profileId"
+          }
+        }
+      },
+      "response": {
+        "status": 202,
+        "body": "{\n  \"data\": {\n    \"requestId\": \"requestId\",\n    \"status\": \"processing\",\n    \"profilesDeleted\": 1.1,\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"eventsDeletedAt\": \"2024-01-15T09:30:00Z\",\n    \"completedAt\": \"2024-01-15T09:30:00Z\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "a66a578e-e02b-4d4f-b2db-12f1e0a18ad7",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "309c705b-3699-4f80-bcdc-095b2718b20e",
+      "name": "Unsubscribe a profile from all the brand's email - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/profiles/{profileId}/unsubscribe",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "profileId": {
+            "equalTo": "profileId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"status\": \"unsubscribed\",\n    \"listsLeft\": 1.1\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "309c705b-3699-4f80-bcdc-095b2718b20e",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "0d649a5a-cf81-4900-bc14-31deb53393eb",
+      "name": "Suppress a profile's address for the brand - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/profiles/{profileId}/suppress",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "profileId": {
+            "equalTo": "profileId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"status\": \"suppressed\",\n    \"reason\": \"hard_bounce\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "0d649a5a-cf81-4900-bc14-31deb53393eb",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "bb701b2e-156d-4247-a8eb-8ec5cc02a5ce",
+      "name": "Update a profile's custom properties - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/profiles/{profileId}/properties",
+        "method": "PATCH",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "profileId": {
+            "equalTo": "profileId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"profileId\": \"profileId\",\n    \"changed\": [\n      \"changed\"\n    ],\n    \"properties\": {\n      \"key\": \"value\"\n    },\n    \"ignoredKeys\": [\n      \"ignoredKeys\"\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "bb701b2e-156d-4247-a8eb-8ec5cc02a5ce",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "245cf65e-c3d9-49e7-93e4-9f909574a3bf",
+      "name": "Status of a privacy deletion - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/privacy-requests/{requestId}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "requestId": {
+            "equalTo": "requestId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"requestId\": \"requestId\",\n    \"status\": \"processing\",\n    \"profilesDeleted\": 1.1,\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"eventsDeletedAt\": \"2024-01-15T09:30:00Z\",\n    \"completedAt\": \"2024-01-15T09:30:00Z\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "245cf65e-c3d9-49e7-93e4-9f909574a3bf",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "61e9ddc9-6f04-4a22-9d21-3cc9664df75d",
+      "name": "The brand's lists - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/lists",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"lists\": [\n      {\n        \"id\": \"id\",\n        \"name\": \"name\",\n        \"memberCount\": 1.1,\n        \"doubleOptIn\": true,\n        \"openToForms\": true\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "61e9ddc9-6f04-4a22-9d21-3cc9664df75d",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "ae0a755c-0b80-48bb-9246-f1c990b99f14",
+      "name": "Create a list - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/lists",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 201,
+        "body": "{\n  \"data\": {\n    \"list\": {\n      \"id\": \"id\",\n      \"name\": \"name\",\n      \"memberCount\": 1.1,\n      \"doubleOptIn\": true,\n      \"openToForms\": true\n    },\n    \"created\": true\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "ae0a755c-0b80-48bb-9246-f1c990b99f14",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "74b2569e-fae7-41cd-bc53-859ec2a609dc",
+      "name": "Subscribe a person to a list - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/lists/{listId}/subscribe",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "listId": {
+            "equalTo": "listId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"profileId\": \"profileId\",\n    \"status\": \"subscribed\",\n    \"confirmationSent\": true,\n    \"suppressed\": true,\n    \"suppressionReason\": \"suppressionReason\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "74b2569e-fae7-41cd-bc53-859ec2a609dc",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "5a6de864-81da-4ff9-8ca5-ecb6040df1a0",
+      "name": "Subscribe up to 100 people to a list - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/lists/{listId}/subscribe/bulk",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "listId": {
+            "equalTo": "listId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"results\": [\n      {\n        \"index\": 1.1,\n        \"email\": \"email\",\n        \"profileId\": null,\n        \"status\": \"subscribed\",\n        \"confirmationSent\": true,\n        \"suppressed\": true,\n        \"suppressionReason\": null,\n        \"ignoredKeys\": [\n          \"ignoredKeys\"\n        ],\n        \"error\": null\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "5a6de864-81da-4ff9-8ca5-ecb6040df1a0",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "7b4ade04-d87b-4912-9973-43fc2683d5f4",
+      "name": "A list's members - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/lists/{listId}/members",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "listId": {
+            "equalTo": "listId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"members\": [\n      {\n        \"profileId\": \"profileId\",\n        \"email\": null,\n        \"firstName\": null,\n        \"lastName\": null,\n        \"status\": \"subscribed\",\n        \"subscribedAt\": null,\n        \"unsubscribedAt\": null,\n        \"joinedAt\": \"2024-01-15T09:30:00Z\"\n      }\n    ],\n    \"nextCursor\": \"nextCursor\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "7b4ade04-d87b-4912-9973-43fc2683d5f4",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "8c8eec9f-8819-4efc-8fb5-71d2105b294a",
+      "name": "Unsubscribe a person from a list - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/lists/{listId}/unsubscribe",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "listId": {
+            "equalTo": "listId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"status\": \"unsubscribed\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "8c8eec9f-8819-4efc-8fb5-71d2105b294a",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "f0e52602-e2a6-4942-94a1-0ce155867ac8",
+      "name": "Track a custom event - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/events",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 202,
+        "body": "{\n  \"data\": {\n    \"accepted\": true,\n    \"eventId\": \"eventId\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "f0e52602-e2a6-4942-94a1-0ce155867ac8",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "63cbfbe0-f58f-4a03-9df3-4102e8332664",
+      "name": "The brand's sending domain - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/sending-domain",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"sendingDomain\": {\n      \"domain\": \"domain\",\n      \"fromAddress\": \"fromAddress\",\n      \"fromName\": \"fromName\",\n      \"replyTo\": \"replyTo\",\n      \"mailFromDomain\": \"mailFromDomain\",\n      \"status\": \"pending\",\n      \"sendingState\": \"active\",\n      \"pausedReason\": \"pausedReason\",\n      \"records\": [\n        {\n          \"type\": \"CNAME\",\n          \"name\": \"name\",\n          \"relativeName\": \"relativeName\",\n          \"value\": \"value\",\n          \"purpose\": \"dkim\",\n          \"required\": true,\n          \"status\": \"verified\",\n          \"note\": null\n        }\n      ],\n      \"dmarc\": {\n        \"status\": \"found\",\n        \"parentDomain\": null,\n        \"checkedAt\": null\n      },\n      \"lastCheckedAt\": \"lastCheckedAt\",\n      \"lastError\": \"lastError\"\n    }\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "63cbfbe0-f58f-4a03-9df3-4102e8332664",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "ffd2c7e8-735f-42e3-8357-76e39203ec5d",
+      "name": "Set up the sending domain - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/sending-domain",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"sendingDomain\": {\n      \"domain\": \"domain\",\n      \"fromAddress\": \"fromAddress\",\n      \"fromName\": \"fromName\",\n      \"replyTo\": \"replyTo\",\n      \"mailFromDomain\": \"mailFromDomain\",\n      \"status\": \"pending\",\n      \"sendingState\": \"active\",\n      \"pausedReason\": \"pausedReason\",\n      \"records\": [\n        {\n          \"type\": \"CNAME\",\n          \"name\": \"name\",\n          \"relativeName\": \"relativeName\",\n          \"value\": \"value\",\n          \"purpose\": \"dkim\",\n          \"required\": true,\n          \"status\": \"verified\",\n          \"note\": null\n        }\n      ],\n      \"dmarc\": {\n        \"status\": \"found\",\n        \"parentDomain\": null,\n        \"checkedAt\": null\n      },\n      \"lastCheckedAt\": \"lastCheckedAt\",\n      \"lastError\": \"lastError\"\n    }\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "ffd2c7e8-735f-42e3-8357-76e39203ec5d",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "36abcf6b-040b-400d-918d-5ee6f694e49b",
+      "name": "Check the sending domain now - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/sending-domain/verify",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"sendingDomain\": {\n      \"domain\": \"domain\",\n      \"fromAddress\": \"fromAddress\",\n      \"fromName\": \"fromName\",\n      \"replyTo\": \"replyTo\",\n      \"mailFromDomain\": \"mailFromDomain\",\n      \"status\": \"pending\",\n      \"sendingState\": \"active\",\n      \"pausedReason\": \"pausedReason\",\n      \"records\": [\n        {\n          \"type\": \"CNAME\",\n          \"name\": \"name\",\n          \"relativeName\": \"relativeName\",\n          \"value\": \"value\",\n          \"purpose\": \"dkim\",\n          \"required\": true,\n          \"status\": \"verified\",\n          \"note\": null\n        }\n      ],\n      \"dmarc\": {\n        \"status\": \"found\",\n        \"parentDomain\": null,\n        \"checkedAt\": null\n      },\n      \"lastCheckedAt\": \"lastCheckedAt\",\n      \"lastError\": \"lastError\"\n    }\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "36abcf6b-040b-400d-918d-5ee6f694e49b",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "9ce81431-d343-4817-bb7b-96043045bdb0",
+      "name": "The brand's click tracking domain - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/click-tracking-domain",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"available\": true,\n    \"cnameTarget\": \"cnameTarget\",\n    \"sendingDomain\": \"sendingDomain\",\n    \"sendingDomainVerified\": true,\n    \"suggestedHostname\": \"suggestedHostname\",\n    \"trackingDomainInUse\": \"trackingDomainInUse\",\n    \"domain\": {\n      \"hostname\": \"hostname\",\n      \"sendingDomain\": \"sendingDomain\",\n      \"status\": \"pending_dns\",\n      \"record\": {\n        \"type\": \"CNAME\",\n        \"name\": \"name\",\n        \"relativeName\": \"relativeName\",\n        \"value\": \"value\"\n      },\n      \"progress\": {\n        \"dns\": true,\n        \"certificate\": true,\n        \"https\": true\n      },\n      \"problem\": \"dns_missing\",\n      \"lastError\": \"lastError\",\n      \"lastCheckedAt\": \"lastCheckedAt\",\n      \"activatedAt\": \"activatedAt\",\n      \"failedAt\": \"failedAt\",\n      \"createdAt\": \"createdAt\"\n    }\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "9ce81431-d343-4817-bb7b-96043045bdb0",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "5cd9299d-0fc9-4df1-b7f2-f85d47fcf8ba",
+      "name": "Set up the click tracking domain - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/click-tracking-domain",
+        "method": "PUT",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"domain\": {\n      \"hostname\": \"hostname\",\n      \"sendingDomain\": \"sendingDomain\",\n      \"status\": \"pending_dns\",\n      \"record\": {\n        \"type\": \"CNAME\",\n        \"name\": \"name\",\n        \"relativeName\": \"relativeName\",\n        \"value\": \"value\"\n      },\n      \"progress\": {\n        \"dns\": true,\n        \"certificate\": true,\n        \"https\": true\n      },\n      \"problem\": \"dns_missing\",\n      \"lastError\": \"lastError\",\n      \"lastCheckedAt\": \"lastCheckedAt\",\n      \"activatedAt\": \"activatedAt\",\n      \"failedAt\": \"failedAt\",\n      \"createdAt\": \"createdAt\"\n    }\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "5cd9299d-0fc9-4df1-b7f2-f85d47fcf8ba",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "e7de147e-4d78-4b99-8ab1-e97e215ff57d",
+      "name": "Remove the click tracking domain - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/click-tracking-domain",
+        "method": "DELETE",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"domain\": {\n      \"hostname\": \"hostname\",\n      \"sendingDomain\": \"sendingDomain\",\n      \"status\": \"pending_dns\",\n      \"record\": {\n        \"type\": \"CNAME\",\n        \"name\": \"name\",\n        \"relativeName\": \"relativeName\",\n        \"value\": \"value\"\n      },\n      \"progress\": {\n        \"dns\": true,\n        \"certificate\": true,\n        \"https\": true\n      },\n      \"problem\": \"dns_missing\",\n      \"lastError\": \"lastError\",\n      \"lastCheckedAt\": \"lastCheckedAt\",\n      \"activatedAt\": \"activatedAt\",\n      \"failedAt\": \"failedAt\",\n      \"createdAt\": \"createdAt\"\n    }\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "e7de147e-4d78-4b99-8ab1-e97e215ff57d",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "3aadfff0-3231-4b7e-83d4-0bf6ffa8faf4",
+      "name": "Check the click tracking domain now - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/click-tracking-domain/recheck",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"domain\": {\n      \"hostname\": \"hostname\",\n      \"sendingDomain\": \"sendingDomain\",\n      \"status\": \"pending_dns\",\n      \"record\": {\n        \"type\": \"CNAME\",\n        \"name\": \"name\",\n        \"relativeName\": \"relativeName\",\n        \"value\": \"value\"\n      },\n      \"progress\": {\n        \"dns\": true,\n        \"certificate\": true,\n        \"https\": true\n      },\n      \"problem\": \"dns_missing\",\n      \"lastError\": \"lastError\",\n      \"lastCheckedAt\": \"lastCheckedAt\",\n      \"activatedAt\": \"activatedAt\",\n      \"failedAt\": \"failedAt\",\n      \"createdAt\": \"createdAt\"\n    }\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "3aadfff0-3231-4b7e-83d4-0bf6ffa8faf4",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "626a29cf-7ece-4e19-91c3-cbadd2a54ad4",
+      "name": "Send a message - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/messages",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 202,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"messages\": [\n      {\n        \"id\": \"id\",\n        \"channel\": \"email\",\n        \"status\": \"queued\",\n        \"to\": \"to\",\n        \"userId\": null\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "626a29cf-7ece-4e19-91c3-cbadd2a54ad4",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "4b91102e-a688-4900-9d67-5353f7925117",
+      "name": "Send up to 100 different messages - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/messages/batch",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 202,
+        "body": "{\n  \"data\": {\n    \"sends\": [\n      {\n        \"id\": \"id\",\n        \"messages\": [\n          {\n            \"id\": \"id\",\n            \"channel\": \"email\",\n            \"status\": \"queued\",\n            \"to\": \"to\",\n            \"userId\": null\n          }\n        ]\n      }\n    ]\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "4b91102e-a688-4900-9d67-5353f7925117",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "01538212-9ff1-4ab1-b366-410ad763510d",
+      "name": "Count who a message would reach - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/messages/estimate",
+        "method": "POST",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"people\": 1.1,\n    \"reachable\": 1.1,\n    \"channels\": {\n      \"push\": {\n        \"reachable\": 1.1,\n        \"devices\": 1.1,\n        \"unreachable\": {\n          \"no_device\": 14\n        }\n      },\n      \"email\": {\n        \"reachable\": 1.1,\n        \"unreachable\": {\n          \"recipient_suppressed\": 2\n        }\n      }\n    }\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "01538212-9ff1-4ab1-b366-410ad763510d",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "a07edaa6-f747-4bd1-a4a6-b053e2489a22",
+      "name": "Get a message - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/messages/{messageId}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "messageId": {
+            "equalTo": "messageId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"sendId\": \"sendId\",\n    \"channel\": \"email\",\n    \"status\": \"queued\",\n    \"to\": \"to\",\n    \"userId\": \"userId\",\n    \"templateId\": \"templateId\",\n    \"subject\": \"subject\",\n    \"tags\": {\n      \"key\": \"value\"\n    },\n    \"error\": {\n      \"code\": \"code\",\n      \"message\": \"message\"\n    },\n    \"devices\": [\n      {\n        \"platform\": \"ios\",\n        \"status\": \"sent\",\n        \"errorCode\": null\n      }\n    ],\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"sentAt\": \"2024-01-15T09:30:00Z\",\n    \"deliveredAt\": \"2024-01-15T09:30:00Z\",\n    \"firstOpenedAt\": \"2024-01-15T09:30:00Z\",\n    \"firstClickedAt\": \"2024-01-15T09:30:00Z\"\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "a07edaa6-f747-4bd1-a4a6-b053e2489a22",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    },
+    {
+      "id": "eca027f4-7e3f-4791-bfc3-f5baa91b4a28",
+      "name": "Get a send's totals - default",
+      "request": {
+        "urlPathTemplate": "/api/v1/public/brands/{clientId}/sends/{sendId}",
+        "method": "GET",
+        "headers": {
+          "Authorization": {
+            "matches": "Bearer .+"
+          }
+        },
+        "pathParameters": {
+          "clientId": {
+            "equalTo": "clientId"
+          },
+          "sendId": {
+            "equalTo": "sendId"
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": "{\n  \"data\": {\n    \"id\": \"id\",\n    \"createdAt\": \"2024-01-15T09:30:00Z\",\n    \"channels\": {\n      \"push\": {\n        \"total\": 1.1,\n        \"queued\": 1.1,\n        \"sent\": 1.1,\n        \"opened\": 1.1,\n        \"failed\": 1.1,\n        \"errors\": {\n          \"no_device\": 14\n        }\n      },\n      \"email\": {\n        \"total\": 1.1,\n        \"queued\": 1.1,\n        \"sent\": 1.1,\n        \"opened\": 1.1,\n        \"failed\": 1.1,\n        \"errors\": {\n          \"no_device\": 14\n        },\n        \"delivered\": 1.1,\n        \"clicked\": 1.1,\n        \"bounced\": 1.1,\n        \"complained\": 1.1\n      }\n    }\n  }\n}",
+        "headers": {
+          "Content-Type": "application/json"
+        }
+      },
+      "uuid": "eca027f4-7e3f-4791-bfc3-f5baa91b4a28",
+      "persistent": true,
+      "priority": 3,
+      "metadata": {
+        "mocklab": {
+          "created": {
+            "at": "2020-01-01T00:00:00.000Z",
+            "via": "SYSTEM"
+          }
+        }
+      }
+    }
+  ],
+  "meta": {
+    "total": 79
+  }
+}
